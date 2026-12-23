@@ -10,7 +10,7 @@ UID:piflarska-s8-1@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20270211T183000Z
 DTEND:20270211T203000Z
-SUMMARY:Piflarska liga: 1. QUIZ
+SUMMARY:Piflarska liga: 1st quiz
 DESCRIPTION:Piflarska liga season 8. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -18,7 +18,7 @@ UID:piflarska-s8-2@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20270222T183000Z
 DTEND:20270222T203000Z
-SUMMARY:Piflarska liga: 2. QUIZ
+SUMMARY:Piflarska liga: 2nd quiz
 DESCRIPTION:Piflarska liga season 8. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -26,7 +26,7 @@ UID:piflarska-s8-3@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20270311T170000Z
 DTEND:20270311T190000Z
-SUMMARY:Piflarska liga: 3. QUIZ
+SUMMARY:Piflarska liga: 3rd quiz
 DESCRIPTION:Piflarska liga season 8. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -34,7 +34,7 @@ UID:piflarska-s8-4@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20270322T170000Z
 DTEND:20270322T190000Z
-SUMMARY:Piflarska liga: 4. QUIZ
+SUMMARY:Piflarska liga: 4th quiz
 DESCRIPTION:Piflarska liga season 8. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -42,7 +42,7 @@ UID:piflarska-s8-5@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20270408T160000Z
 DTEND:20270408T180000Z
-SUMMARY:Piflarska liga: 5. QUIZ
+SUMMARY:Piflarska liga: 5th quiz
 DESCRIPTION:Piflarska liga season 8. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -50,7 +50,7 @@ UID:piflarska-s8-6@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20270419T160000Z
 DTEND:20270419T180000Z
-SUMMARY:Piflarska liga: 6. QUIZ
+SUMMARY:Piflarska liga: 6th quiz
 DESCRIPTION:Piflarska liga season 8. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -58,7 +58,7 @@ UID:piflarska-s8-7@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20270506T160000Z
 DTEND:20270506T180000Z
-SUMMARY:Piflarska liga: 7. QUIZ
+SUMMARY:Piflarska liga: 7th quiz
 DESCRIPTION:Piflarska liga season 8. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -66,7 +66,7 @@ UID:piflarska-s8-8@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20270517T160000Z
 DTEND:20270517T180000Z
-SUMMARY:Piflarska liga: 8. QUIZ
+SUMMARY:Piflarska liga: 8th quiz
 DESCRIPTION:Piflarska liga season 8. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT

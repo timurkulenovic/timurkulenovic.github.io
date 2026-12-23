@@ -10,7 +10,7 @@ UID:piflarska-s7-1@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20260910T160000Z
 DTEND:20260910T180000Z
-SUMMARY:Piflarska liga: 1. QUIZ
+SUMMARY:Piflarska liga: 1st quiz
 DESCRIPTION:Piflarska liga season 7. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -18,7 +18,7 @@ UID:piflarska-s7-2@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20260921T160000Z
 DTEND:20260921T180000Z
-SUMMARY:Piflarska liga: 2. QUIZ
+SUMMARY:Piflarska liga: 2nd quiz
 DESCRIPTION:Piflarska liga season 7. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -26,7 +26,7 @@ UID:piflarska-s7-3@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20261008T160000Z
 DTEND:20261008T180000Z
-SUMMARY:Piflarska liga: 3. QUIZ
+SUMMARY:Piflarska liga: 3rd quiz
 DESCRIPTION:Piflarska liga season 7. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -34,7 +34,7 @@ UID:piflarska-s7-4@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20261019T160000Z
 DTEND:20261019T180000Z
-SUMMARY:Piflarska liga: 4. QUIZ
+SUMMARY:Piflarska liga: 4th quiz
 DESCRIPTION:Piflarska liga season 7. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -42,7 +42,7 @@ UID:piflarska-s7-5@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20261105T170000Z
 DTEND:20261105T190000Z
-SUMMARY:Piflarska liga: 5. QUIZ
+SUMMARY:Piflarska liga: 5th quiz
 DESCRIPTION:Piflarska liga season 7. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -50,7 +50,7 @@ UID:piflarska-s7-6@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20261116T170000Z
 DTEND:20261116T190000Z
-SUMMARY:Piflarska liga: 6. QUIZ
+SUMMARY:Piflarska liga: 6th quiz
 DESCRIPTION:Piflarska liga season 7. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
@@ -58,7 +58,7 @@ UID:piflarska-s7-7@kulenovic.si
 DTSTAMP:20261223T000000Z
 DTSTART:20261203T170000Z
 DTEND:20261203T190000Z
-SUMMARY:Piflarska liga: 7. QUIZ
+SUMMARY:Piflarska liga: 7th quiz
 DESCRIPTION:Piflarska liga season 7. Venue to be announced later.
 END:VEVENT
 BEGIN:VEVENT
