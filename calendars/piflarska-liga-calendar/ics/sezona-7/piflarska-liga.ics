@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kulenovic.si//Piflarska liga 7. sezona//SL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Piflarska liga (7. sezona)
+X-WR-TIMEZONE:Europe/Ljubljana
+BEGIN:VEVENT
+UID:piflarska-s7-1@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20260910T160000Z
+DTEND:20260910T180000Z
+SUMMARY:Piflarska liga: 1. KVIZ
+DESCRIPTION:Piflarska liga 7. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s7-2@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20260921T160000Z
+DTEND:20260921T180000Z
+SUMMARY:Piflarska liga: 2. KVIZ
+DESCRIPTION:Piflarska liga 7. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s7-3@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20261008T160000Z
+DTEND:20261008T180000Z
+SUMMARY:Piflarska liga: 3. KVIZ
+DESCRIPTION:Piflarska liga 7. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s7-4@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20261019T160000Z
+DTEND:20261019T180000Z
+SUMMARY:Piflarska liga: 4. KVIZ
+DESCRIPTION:Piflarska liga 7. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s7-5@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20261105T170000Z
+DTEND:20261105T190000Z
+SUMMARY:Piflarska liga: 5. KVIZ
+DESCRIPTION:Piflarska liga 7. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s7-6@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20261116T170000Z
+DTEND:20261116T190000Z
+SUMMARY:Piflarska liga: 6. KVIZ
+DESCRIPTION:Piflarska liga 7. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s7-7@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20261203T170000Z
+DTEND:20261203T190000Z
+SUMMARY:Piflarska liga: 7. KVIZ
+DESCRIPTION:Piflarska liga 7. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s7-8@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Piflarska liga: FINALE
+DESCRIPTION:Piflarska liga 7. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+END:VCALENDAR

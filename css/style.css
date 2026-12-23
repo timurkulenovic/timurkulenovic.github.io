@@ -263,6 +263,20 @@ tbody tr:nth-child(even) { background: var(--accent-soft); }
 .entry-desc { color: var(--muted); font-size: 0.9rem; }
 .entry:hover .entry-title { color: var(--fg-strong); }
 
+/* Season dropdown (Calendars: Piflarska liga) */
+.entry-dropdown > summary { list-style: none; cursor: pointer; }
+.entry-dropdown > summary::-webkit-details-marker { display: none; }
+.entry-chevron {
+  margin-left: auto; width: 0.55rem; height: 0.55rem; flex: 0 0 auto;
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
+  transform: rotate(45deg); transition: transform var(--transition); margin-right: 0.35rem;
+}
+.entry-dropdown[open] .entry-chevron { transform: rotate(-135deg); }
+.season-list { list-style: none; margin: 0; padding: 0 0 0.6rem 4.5rem; }
+.season-link { display: block; padding: 0.45rem 0; color: var(--fg-strong); text-decoration: none; font-weight: 500; }
+.season-link:hover { text-decoration: underline; }
+.season-meta { color: var(--muted); font-size: 0.85rem; font-weight: 400; margin-left: 0.4rem; }
+
 /* Date tile (leading visual for project entries) */
 .date-tile {
   width: 48px; height: 48px; border-radius: 10px; flex: 0 0 auto;

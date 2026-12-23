@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Piflarska liga calendar · Timur Kulenović</title>
+  <meta name="author" content="Timur Kulenović">
+  <meta name="description" content="Subscribable iCalendar feed for the Piflarska liga quiz schedule (season 7).">
+  <link rel="canonical" href="https://kulenovic.si/calendars/piflarska-liga-calendar/sezona-7/">
+  <link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="/images/favicon-16x16.png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <a class="nav-brand" href="/">Timur</a>
+      <nav>
+        <ul class="nav-links" data-nav-links>
+          <li><a class="nav-link" href="/projects/">Projects</a></li>
+          <li><a class="nav-link" href="/calendars/" aria-current="page">Calendars</a></li>
+          <li><a class="nav-link" href="/cv/">CV</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle color scheme" type="button">
+          <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" data-nav-toggle aria-label="Toggle menu" aria-expanded="false" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="content">
+      <div class="container page">
+        <article class="prose">
+          <h1><span class="grad">Piflarska liga</span></h1>
+  <p class="sub">Season 7 · subscribable calendar</p>
+  <p class="hint">Subscribe once and your calendar app pulls the schedule automatically. Pick <b>Google</b> or <b>Apple</b>, or <b>Copy</b> the URL for any other calendar app.</p>
+  <p class="hint"><b>Google not working?</b> Google’s one-click is flaky. If it says “unable to open calendar”, open Google Calendar → Settings → Add calendar → From URL → paste the copied <code>https://…/*.ics</code> link. That always works.</p>
+
+  <div class="cal-subscribe">
+    <span class="label">All 8 events · one feed</span>
+    <a class="cal-btn cal-btn-google" href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fkulenovic.si%2Fcalendars%2Fpiflarska-liga-calendar%2Fics%2Fsezona-7%2Fpiflarska-liga.ics" target="_blank" rel="noopener">Google</a>
+    <a class="cal-btn cal-btn-apple" href="webcal://kulenovic.si/calendars/piflarska-liga-calendar/ics/sezona-7/piflarska-liga.ics">Apple</a>
+    <button class="cal-btn cal-btn-secondary" onclick="copy('https://kulenovic.si/calendars/piflarska-liga-calendar/ics/sezona-7/piflarska-liga.ics', this)">Copy</button>
+  </div>
+
+  <ul class="cal-list cal-events">
+      <li><span class="date">Thursday, 10 September 2026</span><span class="what"><span class="num">1. KVIZ:</span> <span class="venue">Jazz Klub 300</span></span></li>
+      <li><span class="date">Monday, 21 September 2026</span><span class="what"><span class="num">2. KVIZ:</span> <span class="venue">BAZA</span></span></li>
+      <li><span class="date">Thursday, 8 October 2026</span><span class="what"><span class="num">3. KVIZ:</span> <span class="venue">WOOP! Arena</span></span></li>
+      <li><span class="date">Monday, 19 October 2026</span><span class="what"><span class="num">4. KVIZ:</span> <span class="venue">Nebotičnik</span></span></li>
+      <li><span class="date">Thursday, 5 November 2026</span><span class="what"><span class="num">5. KVIZ:</span> <span class="venue">Zorica</span></span></li>
+      <li><span class="date">Monday, 16 November 2026</span><span class="what"><span class="num">6. KVIZ:</span> <span class="venue">Bistro Švicarija</span></span></li>
+      <li><span class="date">Thursday, 3 December 2026</span><span class="what"><span class="num">7. KVIZ:</span> <span class="venue">Harat&#x27;s Pub</span></span></li>
+      <li><span class="date">Saturday, 19 December 2026</span><span class="what"><span class="finale">FINALE:</span> <span class="venue">Kazina Jazz Club</span></span></li>
+  </ul>
+
+  <p class="cal-note">
+    Piflarska liga, season 7 ·
+    <a href="https://github.com/timurkulenovic/piflarska-liga-calendar" target="_blank" rel="noopener">source</a>
+  </p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2026 Timur Kulenović</div>
+  </footer>
+
+  <script>
+function copy(url, btn) {
+    navigator.clipboard.writeText(url).then(() => {
+      const t = btn.textContent; btn.textContent = 'Copied!';
+      setTimeout(() => btn.textContent = t, 1200);
+    }).catch(() => alert(url));
+  }
+  </script>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

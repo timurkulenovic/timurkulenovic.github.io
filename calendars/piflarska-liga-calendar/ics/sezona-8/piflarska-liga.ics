@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kulenovic.si//Piflarska liga 8. sezona//SL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Piflarska liga (8. sezona)
+X-WR-TIMEZONE:Europe/Ljubljana
+BEGIN:VEVENT
+UID:piflarska-s8-1@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20270211T183000Z
+DTEND:20270211T203000Z
+SUMMARY:Piflarska liga: 1. KVIZ
+DESCRIPTION:Piflarska liga 8. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s8-2@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20270222T183000Z
+DTEND:20270222T203000Z
+SUMMARY:Piflarska liga: 2. KVIZ
+DESCRIPTION:Piflarska liga 8. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s8-3@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20270311T170000Z
+DTEND:20270311T190000Z
+SUMMARY:Piflarska liga: 3. KVIZ
+DESCRIPTION:Piflarska liga 8. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s8-4@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20270322T170000Z
+DTEND:20270322T190000Z
+SUMMARY:Piflarska liga: 4. KVIZ
+DESCRIPTION:Piflarska liga 8. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s8-5@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20270408T160000Z
+DTEND:20270408T180000Z
+SUMMARY:Piflarska liga: 5. KVIZ
+DESCRIPTION:Piflarska liga 8. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s8-6@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20270419T160000Z
+DTEND:20270419T180000Z
+SUMMARY:Piflarska liga: 6. KVIZ
+DESCRIPTION:Piflarska liga 8. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s8-7@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20270506T160000Z
+DTEND:20270506T180000Z
+SUMMARY:Piflarska liga: 7. KVIZ
+DESCRIPTION:Piflarska liga 8. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s8-8@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20270517T160000Z
+DTEND:20270517T180000Z
+SUMMARY:Piflarska liga: 8. KVIZ
+DESCRIPTION:Piflarska liga 8. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+BEGIN:VEVENT
+UID:piflarska-s8-9@kulenovic.si
+DTSTAMP:20261223T000000Z
+DTSTART:20270529T160000Z
+DTEND:20270529T180000Z
+SUMMARY:Piflarska liga: FINALE
+DESCRIPTION:Piflarska liga 8. sezona. Lokacija bo objavljena kasneje.
+END:VEVENT
+END:VCALENDAR
